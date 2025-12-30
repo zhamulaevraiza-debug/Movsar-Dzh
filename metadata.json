@@ -1,0 +1,8 @@
+{
+  "name": "Knowledge Quest & Azkar",
+  "description": "An AI-powered educational platform that generates courses from text, analyzes images, transcribes audio, and provides a companion for daily Azkars.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
